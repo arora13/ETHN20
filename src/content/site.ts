@@ -242,16 +242,8 @@ export const sustain = {
           href: "https://sanjoseparksfoundation.networkforgood.com/projects/91177-seven-trees-community-projects",
         },
         {
-          name: "Local Color Community Murals",
-          href: "https://www.localcolorsj.org/creative-services-program",
-        },
-        {
           name: "Downtown San José Mural Collection",
           href: "https://storymaps.arcgis.com/stories/d5139c270fe5463ba5fe69213268f3da",
-        },
-        {
-          name: "MACSA Latino Youth Center",
-          href: "https://www.somosmayfair.org/macsa",
         },
       ],
     },
