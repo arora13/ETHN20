@@ -64,48 +64,8 @@ export const site = {
 
 export const sections: Section[] = [
   {
-    slug: "legal-system",
-    index: "01",
-    nav: "Legal system / Housing",
-    title: "Legal system / Housing",
-    kicker:
-      "The American legal system and housing market are other places where economic inequality ripples through the Latinė community.",
-    parts: [
-      {
-        title: "Economic Inequality in the Legal System",
-        paragraphs: [
-          "The American legal system and housing market are other places where economic inequality ripples through the Latinė community. For starters, legal fees and fines may seem to carry the same consequences for a given violation, regardless of the individual's race. Yet in reality, their impact varies greatly depending on the charged party's financial situation and race, and it can further drive those consequences and the process. Research shows that \"Black and Latinx defendants are consistently involved with the court system for longer than White defendants, and hold more debt for comparable offenses\" (Bing et al., 2022, p. 128). This quote helps reinforce the point that economic equality looks very different from the perspective of the courtroom and judicial system and can vary beyond just the crime committed and financial background of someone. Still, race is another factor that drives their punishment time and process, which economically also creates further issues. While the monetary value of fees and processes affects someone financially secure differently than someone struggling, the fees and punishments they face go beyond the crime, and that economic disparity is prevalent here as well, further reinforcing the inequity mentioned before. To elaborate, existing institutions can reinforce inequality even when their rules appear neutral on paper.",
-        ],
-      },
-      {
-        title: "Housing Inequality and Generational Wealth",
-        paragraphs: [
-          "Beyond the legal system, economic inequality also affects Latinė communities through unequal access to housing and homeownership. Housing can provide more than a roof over your head; it can directly affect the wealth and opportunities of future generations by shaping their financial security and quality of life. In an article published by The Boston Globe, Johnston, Brinker, and Kardas-Nelson explain that homeownership is a major factor behind racial wealth disparities in Massachusetts. They report that \"Some 70 percent of white households here own their homes, according to census data, compared with 39 percent of Black households and 32 percent of Latino households\" (Johnston et al., 2026). This quote focuses on one state, but it also shows that many Hispanic households have lower homeownership rates, making it harder for Hispanic families to build generational wealth and financial stability. The article's framing of these disparities is also worth noting because it connects homeownership to historical discrimination and broader economic conditions rather than treating it as solely an individual financial decision. It highlights how Latino families face significant disparities in homeownership, limiting opportunities for long-term financial stability. That quote also underlines that Hispanic homeownership remains a significant barrier for the community in general, which is another signal of the structural issues at hand that caused this economic disparity. Whilst homeownership has increased over the past 10 years, housing and mortgage costs remain a major barrier. This can also be linked to the employment inequalities we discussed earlier, as lower wages mean families have less money to save, less money to put down on a mortgage, and less money to afford to live in areas with better economic opportunities. It's interesting to see how the wage gap and economic inequality spill over into other areas of life, creating a vicious cycle of problems and disparities. It also points to the structural issue that economic growth is, in fact, limited in terms of opportunity, as we continue to see saturated job markets and a continued lack of opportunity.",
-        ],
-        image: {
-          src: "/legal/housing-legal.png",
-          alt: "Two women standing in front of a house numbered 15474.",
-        },
-      },
-    ],
-    sources: [
-      {
-        before: "Bing et al. (2022). ",
-        title: "",
-        after: "",
-        href: "https://doi.org/10.7758/RSF.2022.8.2.06",
-      },
-      {
-        before: "Johnston et al. (2026). ",
-        title: "",
-        after: "",
-        href: "https://login.libproxy.scu.edu/login?url=https://www.proquest.com/newspapers/racial-wealth-gap-persists-mass/docview/3373865956/se-2",
-      },
-    ],
-  },
-  {
     slug: "wages",
-    index: "02",
+    index: "01",
     nav: "Wages",
     title: "Wages",
     kicker:
@@ -148,6 +108,46 @@ export const sections: Section[] = [
         title: "",
         after: "",
         href: "https://doi.org/10.1177/000312240907400505",
+      },
+    ],
+  },
+  {
+    slug: "legal-system",
+    index: "02",
+    nav: "Legal system / Housing",
+    title: "Legal system / Housing",
+    kicker:
+      "The American legal system and housing market are other places where economic inequality ripples through the Latinė community.",
+    parts: [
+      {
+        title: "Economic Inequality in the Legal System",
+        paragraphs: [
+          "The American legal system and housing market are other places where economic inequality ripples through the Latinė community. For starters, legal fees and fines may seem to carry the same consequences for a given violation, regardless of the individual's race. Yet in reality, their impact varies greatly depending on the charged party's financial situation and race, and it can further drive those consequences and the process. Research shows that \"Black and Latinx defendants are consistently involved with the court system for longer than White defendants, and hold more debt for comparable offenses\" (Bing et al., 2022, p. 128). This quote helps reinforce the point that economic equality looks very different from the perspective of the courtroom and judicial system and can vary beyond just the crime committed and financial background of someone. Still, race is another factor that drives their punishment time and process, which economically also creates further issues. While the monetary value of fees and processes affects someone financially secure differently than someone struggling, the fees and punishments they face go beyond the crime, and that economic disparity is prevalent here as well, further reinforcing the inequity mentioned before. To elaborate, existing institutions can reinforce inequality even when their rules appear neutral on paper.",
+        ],
+      },
+      {
+        title: "Housing Inequality and Generational Wealth",
+        paragraphs: [
+          "Beyond the legal system, economic inequality also affects Latinė communities through unequal access to housing and homeownership. Housing can provide more than a roof over your head; it can directly affect the wealth and opportunities of future generations by shaping their financial security and quality of life. In an article published by The Boston Globe, Johnston, Brinker, and Kardas-Nelson explain that homeownership is a major factor behind racial wealth disparities in Massachusetts. They report that \"Some 70 percent of white households here own their homes, according to census data, compared with 39 percent of Black households and 32 percent of Latino households\" (Johnston et al., 2026). This quote focuses on one state, but it also shows that many Hispanic households have lower homeownership rates, making it harder for Hispanic families to build generational wealth and financial stability. The article's framing of these disparities is also worth noting because it connects homeownership to historical discrimination and broader economic conditions rather than treating it as solely an individual financial decision. It highlights how Latino families face significant disparities in homeownership, limiting opportunities for long-term financial stability. That quote also underlines that Hispanic homeownership remains a significant barrier for the community in general, which is another signal of the structural issues at hand that caused this economic disparity. Whilst homeownership has increased over the past 10 years, housing and mortgage costs remain a major barrier. This can also be linked to the employment inequalities we discussed earlier, as lower wages mean families have less money to save, less money to put down on a mortgage, and less money to afford to live in areas with better economic opportunities. It's interesting to see how the wage gap and economic inequality spill over into other areas of life, creating a vicious cycle of problems and disparities. It also points to the structural issue that economic growth is, in fact, limited in terms of opportunity, as we continue to see saturated job markets and a continued lack of opportunity.",
+        ],
+        image: {
+          src: "/legal/housing-legal.png",
+          alt: "Two women standing in front of a house numbered 15474.",
+        },
+      },
+    ],
+    sources: [
+      {
+        before: "Bing et al. (2022). ",
+        title: "",
+        after: "",
+        href: "https://doi.org/10.7758/RSF.2022.8.2.06",
+      },
+      {
+        before: "Johnston et al. (2026). ",
+        title: "",
+        after: "",
+        href: "https://login.libproxy.scu.edu/login?url=https://www.proquest.com/newspapers/racial-wealth-gap-persists-mass/docview/3373865956/se-2",
       },
     ],
   },
