@@ -231,16 +231,8 @@ export const sustain = {
       title: "Latino art, murals and cultural preservation",
       links: [
         {
-          name: "Mexican Heritage Plaza Donations",
-          href: "https://mhplaza.org/donate",
-        },
-        {
           name: "MACLA Latino Arts Donations",
           href: "https://maclaarte.org/support/",
-        },
-        {
-          name: "Project Kooltura Community Mural Donations",
-          href: "https://sanjoseparksfoundation.networkforgood.com/projects/91177-seven-trees-community-projects",
         },
         {
           name: "Downtown San José Mural Collection",
