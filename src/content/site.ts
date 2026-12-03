@@ -203,7 +203,8 @@ export const sustain = {
   index: "04",
   nav: "Call to action",
   title: "Call to action",
-  kicker: "",
+  kicker:
+    "Check out these organizations and ways to get involved with uplifting and growing the Latine community.",
   groups: [
     {
       title: "SCU organizations and events",

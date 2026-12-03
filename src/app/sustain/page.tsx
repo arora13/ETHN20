@@ -5,7 +5,7 @@ import { sustain } from "@/content/site";
 
 export const metadata: Metadata = {
   title: sustain.title,
-  description: sustain.title,
+  description: sustain.kicker,
 };
 
 export default function SustainPage() {
@@ -20,6 +20,9 @@ export default function SustainPage() {
             <h1 className="mt-4 max-w-4xl font-display text-[clamp(3.4rem,8vw,7rem)] leading-[0.9] tracking-[-0.035em] text-balance">
               Call to <span className="font-light italic">action.</span>
             </h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-paper/80 md:text-xl">
+              {sustain.kicker}
+            </p>
           </div>
         </header>
 
