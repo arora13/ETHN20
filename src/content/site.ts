@@ -206,22 +206,6 @@ export const sustain = {
   kicker: "",
   groups: [
     {
-      links: [
-        {
-          name: "Latina Coalition of Silicon Valley",
-          href: "https://www.latinacoalition.org/make-a-donation",
-        },
-        {
-          name: "Latina Leadership and Career Development",
-          href: "https://www.latinacoalition.org/ella",
-        },
-        {
-          name: "SOMOS Mayfair",
-          href: "https://www.somosmayfair.org/",
-        },
-      ],
-    },
-    {
       title: "SCU organizations and events",
       links: [
         {
